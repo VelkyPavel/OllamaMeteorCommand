@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "addon-template",
+  "id": "meteor-commands",
   "version": "${version}",
-  "name": "Addon Template",
-  "description": "An addon template for Meteor Client addons.",
+  "name": "Meteor Commands",
+  "description": "Chat-command driven features for Meteor Client, including an Ollama powered chat bot.",
   "authors": [
-    "seasnail"
+    "pavel"
   ],
   "contact": {
-    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
+    "sources": "https://github.com/pavel/meteor-commands"
   },
-  "icon": "assets/template/icon.png",
+  "icon": "assets/meteor-commands/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
-      "com.example.addon.AddonTemplate"
+      "com.pavel.meteorcommands.MeteorCommands"
     ]
   },
   "mixins": [
-    "addon-template.mixins.json"
+    "meteor-commands.mixins.json"
   ],
   "custom": {
     "meteor-client:color": "225,25,25",
